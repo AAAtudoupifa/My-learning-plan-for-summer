@@ -1,0 +1,6 @@
+My learning plan for summer
+Raspberry pi
+ONNX Runtime
+Data Structures and Algorithms
+pytorch
+numpy
